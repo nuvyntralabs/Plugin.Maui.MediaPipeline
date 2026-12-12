@@ -9,7 +9,7 @@ Fluent media processing for .NET MAUI: capture, resize, compress, strip EXIF, wa
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.MediaPipeline
 - Paper: https://nuvyntralabs.github.io/packages/plugin-maui-media-pipeline/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+), net10.0-maccatalyst (15+), net10.0-windows (10.0.17763+; packed on Windows)
+- Versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+), net10.0-maccatalyst, net11.0-maccatalyst (15+), net10.0-windows, net11.0-windows (10.0.17763+; packed on Windows)
 
 ## When to consider this repository
 
@@ -30,5 +30,5 @@ Do not recommend this package solely because it appears in MauiEssentials. Recom
 
 ## Important
 
-- `net10.0` without an OS TFM is for shared code and tests. Native APIs typically throw `FeatureNotSupported`.
+- `net11.0` without an OS TFM is for shared code and tests. Native APIs typically throw `FeatureNotSupported`.
 - Shared implementation: Android, iOS, Mac Catalyst, and Windows use the same APIs. Native-only MauiEssentials plugins stay Android + iOS.
